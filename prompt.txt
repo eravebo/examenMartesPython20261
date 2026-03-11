@@ -1,0 +1,27 @@
+Como estudiante de análisis de datos con Python por favor crea una solución para una empresa de servicios públicos que quiere un prototipo en Python para gestionar lecturas numéricas y datos básicos de usuarios. La solución debe utilizar funciones con def, listas, diccionarios, métodos de listas, ciclos y estructuras condicionales. El programa debe seguir el flujo definido en el diagrama y respetar la modularización por funciones especificando inputs, proceso y outputs.
+El programa debe incluir las siguientes funciones y comportamientos:
+Función registrar_usuario
+Inputs: correo, contraseña.
+Proceso: utilizar un ciclo while para permitir el registro de máximo 5 usuarios. Los datos deben almacenarse en un diccionario llamado usuarios donde la clave sea el correo y el valor sea la contraseña. Antes de registrar se debe verificar que el correo no exista previamente en el diccionario.
+Output: diccionario usuarios actualizado.
+Función login
+Inputs: correo, contraseña, diccionario usuarios.
+Proceso: permitir máximo 3 intentos de acceso utilizando un ciclo for. En cada intento se deben validar las credenciales contra el diccionario usuarios. Si el correo existe y la contraseña coincide se concede acceso. Si no coincide se debe mostrar un mensaje que diga: “Credenciales incorrectas. Intentos restantes: X”. En el tercer intento fallido se debe mostrar un mensaje de "Cuenta bloqueada temporalmente" y finalizar el programa.
+Output: valor booleano que indique si el acceso fue concedido o no.
+Función crear_usuarios_servicio
+Inputs: ninguno.
+Proceso: crear una lista llamada usuarios_servicio que contenga 10 diccionarios. Cada diccionario debe representar un usuario del servicio con los siguientes datos: id, nombre, documento, estrato, consumoEnergetico y estado. El campo consumoEnergetico debe ser una lista de 30 valores numéricos que representen el consumo diario de energía. El campo estado debe poder tener valores “ACTIVO” o “SUSPENDIDO”.
+Output: lista usuarios_servicio con 10 diccionarios.
+Función mostrar_menu
+Inputs: IF Loguin=True
+Proceso: mostrar un menú con las siguientes opciones:
+1 gestionar 
+2 salir del sistema
+Output: opción elegida por el usuario.
+Función ordenar_usuarios_por_consumo
+Inputs: IF opción de la función mostrar_menu==1 entonces tomar la lista usuarios_servicio.
+Proceso: calcular el consumo total mensual de cada usuario utilizando la suma de los valores de la lista consumoEnergetico. Luego ordenar los usuarios de menor a mayor consumo total utilizando la función sorted.
+Output: print lista de usuarios ordenada por consumo energético.
+Flujo general del programa
+Primero ejecutar la función registrar_usuario para registrar los usuarios del sistema. Luego ejecutar la función login utilizando el diccionario de usuarios registrados. Si el acceso es correcto se debe crear la lista de usuarios del servicio utilizando la función crear_usuarios_servicio. Después se debe mostrar el menú utilizando un ciclo que permita ejecutar las opciones hasta que el usuario decida salir. Si se selecciona la opción de gestionar usuarios se debe ejecutar la función ordenar_usuarios_por_consumo y mostrar los resultados. Si se selecciona salir el programa finaliza.
+Indicame si tienes preguntas para hacer el codigo funcional y completo. 
